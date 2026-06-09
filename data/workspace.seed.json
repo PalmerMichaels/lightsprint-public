@@ -1,0 +1,460 @@
+{
+  "generatedAt": "2026-06-09T00:00:00.000Z",
+  "workspace": {
+    "name": "Sprint Relay Clean-Room Demo",
+    "description": "Synthetic collaborative product development workspace for onboarding, requirements, roadmap, sprint, launch, feedback, and role-aware status planning.",
+    "disclaimer": "Clean-room, non-regulated demonstration using synthetic data and mocked integrations only. No proprietary product documents, private team data, copied assets, credentials, or live third-party actions are included."
+  },
+  "onboarding": [
+    {
+      "id": "ONB-001",
+      "title": "Create shared workspace",
+      "ownerRole": "founder",
+      "status": "done"
+    },
+    {
+      "id": "ONB-002",
+      "title": "Invite core product roles",
+      "ownerRole": "product",
+      "status": "done"
+    },
+    {
+      "id": "ONB-003",
+      "title": "Connect mocked collaboration integrations",
+      "ownerRole": "engineering",
+      "status": "done"
+    },
+    {
+      "id": "ONB-004",
+      "title": "Capture first product requirements",
+      "ownerRole": "product",
+      "status": "done"
+    },
+    {
+      "id": "ONB-005",
+      "title": "Run launch rehearsal",
+      "ownerRole": "growth",
+      "status": "active"
+    }
+  ],
+  "team": [
+    {
+      "id": "TM-001",
+      "name": "Ava",
+      "role": "founder",
+      "capacity": 4
+    },
+    {
+      "id": "TM-002",
+      "name": "Priya",
+      "role": "product",
+      "capacity": 12
+    },
+    {
+      "id": "TM-003",
+      "name": "Mateo",
+      "role": "design",
+      "capacity": 8
+    },
+    {
+      "id": "TM-004",
+      "name": "Quinn",
+      "role": "engineering",
+      "capacity": 16
+    },
+    {
+      "id": "TM-005",
+      "name": "Rowan",
+      "role": "research",
+      "capacity": 6
+    },
+    {
+      "id": "TM-006",
+      "name": "Nina",
+      "role": "growth",
+      "capacity": 5
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ-001",
+      "name": "Customer Signal Hub",
+      "stage": "alpha",
+      "goal": "Help a product team convert discovery notes into launch-ready sprint work without using live external systems.",
+      "setupChecklist": [
+        {
+          "label": "Synthetic personas accepted",
+          "complete": true
+        },
+        {
+          "label": "Non-regulated sandbox disclaimer accepted",
+          "complete": true
+        },
+        {
+          "label": "Mock ticketing namespace prepared",
+          "complete": true
+        },
+        {
+          "label": "Launch success metrics reviewed",
+          "complete": false
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "projectId": "PRJ-001",
+      "title": "Guided onboarding map",
+      "problem": "New teams need one shared path from idea intake to launch rehearsal.",
+      "persona": "Founders and product leads",
+      "value": 9,
+      "effort": 5,
+      "confidence": 0.82,
+      "status": "ready",
+      "ownerRole": "product",
+      "acceptanceCriteria": [
+        "Shows required setup steps and current completion state.",
+        "Highlights the next owner role responsible for progress.",
+        "Works entirely from synthetic seed data."
+      ],
+      "tags": [
+        "onboarding",
+        "workspace"
+      ],
+      "workItems": [
+        {
+          "id": "WI-001",
+          "title": "Confirm onboarding milestone copy",
+          "role": "product",
+          "effort": 2,
+          "status": "review"
+        },
+        {
+          "id": "WI-002",
+          "title": "Design progress map states",
+          "role": "design",
+          "effort": 3,
+          "status": "doing"
+        },
+        {
+          "id": "WI-003",
+          "title": "Wire onboarding summary renderer",
+          "role": "engineering",
+          "effort": 4,
+          "status": "todo",
+          "blockedBy": [
+            "WI-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "REQ-002",
+      "projectId": "PRJ-001",
+      "title": "Requirement interview board",
+      "problem": "Teams need to turn customer and stakeholder conversations into structured requirements.",
+      "persona": "Product managers and researchers",
+      "value": 8,
+      "effort": 4,
+      "confidence": 0.9,
+      "status": "planned",
+      "ownerRole": "research",
+      "acceptanceCriteria": [
+        "Captures synthetic interview signals with linked requirements.",
+        "Separates positive, neutral, and risk sentiment.",
+        "Avoids any real customer data or regulated records."
+      ],
+      "tags": [
+        "requirements",
+        "research"
+      ],
+      "workItems": [
+        {
+          "id": "WI-004",
+          "title": "Normalize synthetic research notes",
+          "role": "research",
+          "effort": 3,
+          "status": "doing"
+        },
+        {
+          "id": "WI-005",
+          "title": "Define requirement confidence rubric",
+          "role": "product",
+          "effort": 3,
+          "status": "todo"
+        },
+        {
+          "id": "WI-006",
+          "title": "Render feedback summary loop",
+          "role": "engineering",
+          "effort": 5,
+          "status": "todo",
+          "blockedBy": [
+            "WI-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "REQ-003",
+      "projectId": "PRJ-001",
+      "title": "Roadmap priority lanes",
+      "problem": "Cross-functional teams need transparent prioritization across now, next, and later work.",
+      "persona": "Product and engineering leaders",
+      "value": 7,
+      "effort": 3,
+      "confidence": 0.78,
+      "status": "ready",
+      "ownerRole": "product",
+      "acceptanceCriteria": [
+        "Calculates priority from value, confidence, and effort.",
+        "Places requirements into deterministic now, next, and later lanes.",
+        "Explains each score in plain language."
+      ],
+      "tags": [
+        "roadmap",
+        "backlog"
+      ],
+      "workItems": [
+        {
+          "id": "WI-007",
+          "title": "Review scoring thresholds",
+          "role": "product",
+          "effort": 2,
+          "status": "todo"
+        },
+        {
+          "id": "WI-008",
+          "title": "Prototype lane descriptions",
+          "role": "design",
+          "effort": 2,
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "REQ-004",
+      "projectId": "PRJ-001",
+      "title": "Launch room checklist",
+      "problem": "Teams need a shared view of launch readiness before inviting real users.",
+      "persona": "Growth leads and founders",
+      "value": 8,
+      "effort": 6,
+      "confidence": 0.72,
+      "status": "idea",
+      "ownerRole": "growth",
+      "acceptanceCriteria": [
+        "Shows launch rehearsal tasks and open blockers.",
+        "Keeps launch actions simulated and local.",
+        "Provides a caution note for unresolved risks."
+      ],
+      "tags": [
+        "launch",
+        "collaboration"
+      ],
+      "workItems": [
+        {
+          "id": "WI-009",
+          "title": "Draft synthetic launch checklist",
+          "role": "growth",
+          "effort": 3,
+          "status": "todo"
+        },
+        {
+          "id": "WI-010",
+          "title": "Add readiness status rules",
+          "role": "engineering",
+          "effort": 4,
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "REQ-005",
+      "projectId": "PRJ-001",
+      "title": "Design and research feedback loop",
+      "problem": "Design critique and research findings often drift away from roadmap decisions.",
+      "persona": "Designers, researchers, and PMs",
+      "value": 7,
+      "effort": 4,
+      "confidence": 0.74,
+      "status": "ready",
+      "ownerRole": "design",
+      "acceptanceCriteria": [
+        "Links synthetic critique notes to requirements.",
+        "Summarizes risk signals separately from positive signals.",
+        "Makes feedback visible in sprint planning output."
+      ],
+      "tags": [
+        "design",
+        "feedback"
+      ],
+      "workItems": [
+        {
+          "id": "WI-011",
+          "title": "Cluster critique notes by requirement",
+          "role": "design",
+          "effort": 2,
+          "status": "todo"
+        },
+        {
+          "id": "WI-012",
+          "title": "Review research risk labels",
+          "role": "research",
+          "effort": 2,
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "REQ-006",
+      "projectId": "PRJ-001",
+      "title": "Mock integration relay",
+      "problem": "Teams want ticket, repository, docs, and chat context without triggering live external actions in a demo.",
+      "persona": "Engineering and operations leads",
+      "value": 6,
+      "effort": 4,
+      "confidence": 0.86,
+      "status": "planned",
+      "ownerRole": "engineering",
+      "acceptanceCriteria": [
+        "Lists mocked integration status for ticketing, repository, docs, and chat.",
+        "Uses mock URLs and sample artifact identifiers only.",
+        "States that no live sync occurs."
+      ],
+      "tags": [
+        "integrations",
+        "mocking"
+      ],
+      "workItems": [
+        {
+          "id": "WI-013",
+          "title": "Verify mock integration metadata",
+          "role": "engineering",
+          "effort": 2,
+          "status": "done"
+        },
+        {
+          "id": "WI-014",
+          "title": "Document simulated integration boundaries",
+          "role": "product",
+          "effort": 2,
+          "status": "todo"
+        }
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "id": "FB-001",
+      "projectId": "PRJ-001",
+      "source": "research",
+      "summary": "Synthetic interview notes indicate teams want a single launch path instead of scattered status threads.",
+      "sentiment": "positive",
+      "linkedRequirementIds": [
+        "REQ-001",
+        "REQ-004"
+      ]
+    },
+    {
+      "id": "FB-002",
+      "projectId": "PRJ-001",
+      "source": "design",
+      "summary": "Prototype critique asks for clearer visual distinction between roadmap lanes and sprint commitments.",
+      "sentiment": "neutral",
+      "linkedRequirementIds": [
+        "REQ-003",
+        "REQ-005"
+      ]
+    },
+    {
+      "id": "FB-003",
+      "projectId": "PRJ-001",
+      "source": "team",
+      "summary": "Synthetic engineering retro flags that integration demos must never send real tickets, commits, docs, or messages.",
+      "sentiment": "risk",
+      "linkedRequirementIds": [
+        "REQ-006"
+      ]
+    },
+    {
+      "id": "FB-004",
+      "projectId": "PRJ-001",
+      "source": "customer",
+      "summary": "Mock customer advisory panel wants requirement confidence shown next to each sprint candidate.",
+      "sentiment": "positive",
+      "linkedRequirementIds": [
+        "REQ-002",
+        "REQ-003"
+      ]
+    },
+    {
+      "id": "FB-005",
+      "projectId": "PRJ-001",
+      "source": "research",
+      "summary": "Synthetic diary study notes that launch checklists need an explicit owner before a release rehearsal.",
+      "sentiment": "risk",
+      "linkedRequirementIds": [
+        "REQ-004"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "id": "INT-001",
+      "name": "Mock Ticket Desk",
+      "kind": "ticketing",
+      "mocked": true,
+      "target": "mock://ticketing/sprint-relay",
+      "status": "simulated",
+      "exampleArtifacts": [
+        "TICKET-101",
+        "TICKET-102",
+        "TICKET-103"
+      ]
+    },
+    {
+      "id": "INT-002",
+      "name": "Mock Repository Mirror",
+      "kind": "repository",
+      "mocked": true,
+      "target": "mock://repository/product-demo",
+      "status": "simulated",
+      "exampleArtifacts": [
+        "branch/demo-roadmap",
+        "commit/000-synthetic"
+      ]
+    },
+    {
+      "id": "INT-003",
+      "name": "Mock Docs Shelf",
+      "kind": "docs",
+      "mocked": true,
+      "target": "mock://docs/requirements",
+      "status": "connected",
+      "exampleArtifacts": [
+        "PRD-SYN-001",
+        "LAUNCH-SYN-002"
+      ]
+    },
+    {
+      "id": "INT-004",
+      "name": "Mock Team Channel",
+      "kind": "chat",
+      "mocked": true,
+      "target": "mock://chat/product-room",
+      "status": "paused",
+      "exampleArtifacts": [
+        "thread-synthetic-standup",
+        "thread-launch-rehearsal"
+      ]
+    }
+  ],
+  "sprint": {
+    "name": "Launch Rehearsal Sprint",
+    "startsOn": "2026-06-15",
+    "endsOn": "2026-06-26",
+    "launchTarget": "Internal synthetic rehearsal only"
+  }
+}

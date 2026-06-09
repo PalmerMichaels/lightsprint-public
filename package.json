@@ -1,0 +1,27 @@
+{
+  "name": "lightsprint-public",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript demo of a collaborative product development workspace using synthetic data and mocked integrations.",
+  "private": false,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build --silent && node dist/src/cli.js",
+    "demo": "npm run start",
+    "validate": "npm run build --silent && node dist/tests/validate.js",
+    "test": "npm run validate"
+  },
+  "keywords": [
+    "clean-room",
+    "product-development",
+    "roadmap",
+    "sprint-planning",
+    "typescript"
+  ],
+  "author": "Clean-room public demo contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3"
+  }
+}
